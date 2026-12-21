@@ -612,11 +612,13 @@ def item_assets_factory(collection: str) -> dict:
         "arcticdem-mosaics-v4.1-10m": arcticdem_moasics_v4_1_item_assets,
         "arcticdem-mosaics-v4.1-32m": arcticdem_moasics_v4_1_item_assets,
         "arcticdem-strips-s2s041-2m": strip_vs2s041_item_assets,
+        "arcticdem-strips-s2s042-2m": strip_vs2s041_item_assets,
         "earthdem-strips-s2s041-2m": strip_vs2s041_item_assets,
         "rema-mosaics-v2.0-2m": rema_mosaic_v2_0_item_assets,
         "rema-mosaics-v2.0-10m": rema_mosaic_v2_0_item_assets,
         "rema-mosaics-v2.0-32m": rema_mosaic_v2_0_item_assets,
         "rema-strips-s2s041-2m": strip_vs2s041_item_assets,
+        "rema-strips-s2s042-2m": strip_vs2s041_item_assets,
     }
     resolution = collection.split("-")[-1]
     return item_asset_dict_funcs[collection](resolution)

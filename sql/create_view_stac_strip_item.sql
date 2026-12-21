@@ -5,7 +5,10 @@ WITH canonical_strips AS (
     -- may change in the future. Use a combination of dem_id & stripdemid (includes SETSM version) to
     -- ensure the correct rows from these tables are joined (e.g. USING (dem_id, stripdemid) ).
     SELECT
-        format('%s-strips-s2s041-2m', sd_release.project) AS collection,
+        CASE
+            WHEN s2s_ver='4.2' THEN format('%s-strips-s2s042-2m'::text, sd_release.project)
+            ELSE format('%s-strips-s2s041-2m'::text, sd_release.project)
+        END AS collection,
         dem_id AS item_id,
         dem_id,
         stripdemid
@@ -37,7 +40,10 @@ collection_title_lookup AS (
         VALUES
             ('arcticdem-strips-s2s041-2m', 'ArcticDEM 2m DEM Strips, version s2s041'),
             ('earthdem-strips-s2s041-2m', 'EarthDEM 2m DEM Strips, version s2s041'),
-            ('rema-strips-s2s041-2m', 'REMA 2m DEM Strips, version s2s041')
+            ('rema-strips-s2s041-2m', 'REMA 2m DEM Strips, version s2s041'),
+            ('arcticdem-strips-s2s042-2m','ArcticDEM 2m DEM Strips, version s2s042'),
+            ('earthdem-strips-s2s042-2m','EarthDEM 2m DEM Strips, version s2s042'),
+            ('rema-strips-s2s042-2m','REMA 2m DEM Strips, version s2s042')
     ) AS collection_title(collection, title)
 ),
 
