@@ -13,11 +13,13 @@ COLLECTIONS = {
     "arcticdem-mosaics-v4.1-10m",
     "arcticdem-mosaics-v4.1-32m",
     "arcticdem-strips-s2s041-2m",
+    "arcticdem-strips-s2s042-2m",
     "earthdem-strips-s2s041-2m",
     "rema-mosaics-v2.0-2m",
     "rema-mosaics-v2.0-10m",
     "rema-mosaics-v2.0-32m",
     "rema-strips-s2s041-2m",
+    "rema-strips-s2s042-2m",
 }
 
 
